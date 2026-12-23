@@ -23,6 +23,16 @@
 
 ---
 
+## Recruiter quick start
+
+**Positioning:** Technical Product Management · API contracts · Integration reliability · Product delivery
+
+Review in order: [OpenAPI contract](02-api-documentation/travel-booking-openapi.yaml) · [Postman collection](03-postman/booking-api.postman_collection.json) · [API test strategy](05-testing/api-test-strategy.md) · [System design](04-system-design/README.md).
+
+**Evidence status:** examples are synthetic and use a reserved placeholder host. Test cases are defined but not marked as executed or passed. No live API or production deployment is claimed.
+
+---
+
 ## ✦ What this lab is
 
 Technical Product Management sits at the intersection of **customer needs, business outcomes and engineering execution**.
