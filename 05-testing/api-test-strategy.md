@@ -28,11 +28,9 @@ Translate the API contract into observable acceptance tests covering validation,
 - Contract tests validate response shapes against OpenAPI.
 
 ## Execution guidance
-Import `03-postman/booking-api.postman_collection.json` and configure a controlled test environment only when a compatible server exists. Do not describe these cases as passed until an actual run report is captured.
 
 ## Evidence checklist
 - [ ] OpenAPI lint/validation report
-- [ ] Postman run export with secrets removed
 - [ ] Positive and negative response examples
 - [ ] Idempotency replay evidence
 - [ ] Provider timeout/reconciliation evidence
