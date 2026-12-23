@@ -131,3 +131,10 @@ Never commit credentials, access tokens, private certificates, production endpoi
 </div>
 
 <p align="center"><sub>Built and maintained by <strong>Nithin Ravindran</strong> · Technical Product Management Portfolio</sub></p>
+
+
+## Postman execution evidence
+
+The `03-postman` collection is runnable against Postman Echo and has a GitHub Actions Newman workflow. This is a **public-echo API testing demonstration**, not a production booking API test. After a workflow run completes, download the `postman-newman-execution-report` artifact from the Actions run to inspect the actual JSON and HTML execution reports.
+
+[Postman test guide](03-postman/README.md) · [Workflow](.github/workflows/postman-tests.yml) · [Actions runs](https://github.com/NithinRavindran/Technical-Product-Management-Lab/actions/workflows/postman-tests.yml)

@@ -1,0 +1,30 @@
+name: Postman API demo tests
+on:
+  push:
+    branches: [main]
+    paths: ['03-postman/**', '.github/workflows/postman-tests.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  newman:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Install Newman
+        run: npm install --global newman newman-reporter-htmlextra
+      - name: Run Postman collection and generate reports
+        run: |
+          mkdir -p reports
+          newman run 03-postman/booking-api.postman_collection.json --reporters cli,json,htmlextra --reporter-json-export reports/newman-results.json --reporter-htmlextra-export reports/newman-report.html
+      - name: Upload execution reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: postman-newman-execution-report
+          path: reports/
+          if-no-files-found: warn
+          retention-days: 30

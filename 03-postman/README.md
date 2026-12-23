@@ -1,32 +1,24 @@
-**Technical Product Management Lab** · [Home](../README.md) · [Previous: API documentation](../02-api-documentation/README.md) · [Next: System design →](../04-system-design/README.md)
+# Postman API testing
 
----
+## Runnable CI demonstration
 
-# 03 — Postman and API Testing
+The collection uses the public **Postman Echo** service. It includes GET query-parameter checks, a POST JSON payload check and a response-header check. This demonstrates API request/response validation; it does not claim that a real travel booking backend was tested.
 
-## Purpose
-A Postman collection makes API scenarios repeatable for product, QA and engineering reviews. The sample collection in this folder uses a reserved `.example.test` host and synthetic identifiers; it will not call a real service.
+### Run locally
 
-## Suggested environment variables
-| Variable | Example | Handling |
-|---|---|---|
-| `baseUrl` | `https://api.example.test/v1` | Non-secret |
-| `accessToken` | Set locally | Secret; never commit |
-| `bookingId` | `BK-1042` | Synthetic test ID |
+```bash
+npm install --global newman newman-reporter-htmlextra
+newman run 03-postman/booking-api.postman_collection.json --reporters cli,json,htmlextra --reporter-json-export newman-results.json --reporter-htmlextra-export newman-report.html
+```
 
-## Test scenarios
-1. Retrieve a known booking — expect 200 and required response fields.
-2. Retrieve an unknown booking — expect 404.
-3. Create a booking with missing traveller ID — expect validation failure.
-4. Create a booking without authentication — expect 401.
-5. Retry a create request with the same idempotency key — verify no duplicate booking.
-6. Simulate provider timeout — verify user-facing status and support traceability.
+### Automated execution
 
-## What a PM should inspect
-- Are scenarios aligned with acceptance criteria?
-- Are test data and environment safe?
-- Are negative paths covered?
-- Can QA correlate a request with logs using a trace or correlation ID?
-- Is the expected behaviour agreed for asynchronous or uncertain outcomes?
+GitHub Actions runs Newman when this collection or its workflow changes, and can also be started manually from **Actions → Postman API demo tests → Run workflow**.
 
-Import [booking-api.postman_collection.json](booking-api.postman_collection.json) into Postman to inspect the example requests. It uses a placeholder domain and requires a real test environment to execute.
+The workflow uploads `newman-results.json` and `newman-report.html` as the `postman-newman-execution-report` artifact. An execution report should be described as actual only after a workflow run completes; do not commit fabricated sample results.
+
+### Scope and limitations
+- Uses `https://postman-echo.com`, a public request-echo service.
+- Validates HTTP status, echoed JSON values and response headers.
+- Does not validate booking business rules, production authentication, supplier integrations or a live booking database.
+- Public service availability and network conditions can affect CI results.
