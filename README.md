@@ -27,7 +27,6 @@
 
 **Positioning:** Technical Product Management · API contracts · Integration reliability · Product delivery
 
-Review in order: [OpenAPI contract](02-api-documentation/travel-booking-openapi.yaml) · [Postman collection](03-postman/booking-api.postman_collection.json) · [API test strategy](05-testing/api-test-strategy.md) · [System design](04-system-design/README.md).
 
 **Evidence status:** examples are synthetic and use a reserved placeholder host. Test cases are defined but not marked as executed or passed. No live API or production deployment is claimed.
 
@@ -51,7 +50,6 @@ This repository is a practical showcase of the technical product skills needed t
 |---|---|---|
 | **01 · API fundamentals** | REST, HTTP methods, status codes, JSON and API literacy | [Explore →](01-api-fundamentals/README.md) |
 | **02 · API documentation** | OpenAPI contract, endpoint design and documentation review | [Explore →](02-api-documentation/README.md) |
-| **03 · API testing** | Postman collection, environments and positive/negative scenarios | [Explore →](03-postman/README.md) |
 | **04 · System design** | Architecture context, sequence diagrams and system boundaries | [Explore →](04-system-design/README.md) |
 | **05 · Integrations** | Timeouts, retries, idempotency, webhooks and reconciliation | [Explore →](05-integrations/README.md) |
 | **06 · Technical requirements** | User stories, acceptance criteria, NFRs, dependencies and risks | [Explore →](06-technical-requirements/README.md) |
@@ -81,7 +79,6 @@ This repository is a practical showcase of the technical product skills needed t
 | ARTEFACT | PURPOSE |
 |---|---|
 | [OpenAPI specification](02-api-documentation/travel-booking-openapi.yaml) | Example contract for booking creation and retrieval |
-| [Postman collection](03-postman/booking-api.postman_collection.json) | Importable request examples using a reserved placeholder host |
 | [System design diagrams](04-system-design/README.md) | Context and sequence views of a booking workflow |
 | [Technical feature brief](06-technical-requirements/README.md) | Scope, user story, Given/When/Then criteria and NFR prompts |
 
@@ -103,7 +100,6 @@ This repository is a practical showcase of the technical product skills needed t
 ![JSON](https://img.shields.io/badge/JSON-Data-64748b?style=flat-square)
 ![OpenAPI](https://img.shields.io/badge/OpenAPI-Specification-6b4fbb?style=flat-square)
 ![Swagger](https://img.shields.io/badge/Swagger-Documentation-85a30a?style=flat-square)
-![Postman](https://img.shields.io/badge/Postman-API%20Testing-ff6c37?style=flat-square)
 ![Mermaid](https://img.shields.io/badge/Mermaid-Diagrams-334155?style=flat-square)
 ![SQL](https://img.shields.io/badge/SQL-Data%20Concepts-2563eb?style=flat-square)
 ![Agile](https://img.shields.io/badge/Agile-Delivery-0f766e?style=flat-square)
@@ -133,8 +129,5 @@ Never commit credentials, access tokens, private certificates, production endpoi
 <p align="center"><sub>Built and maintained by <strong>Nithin Ravindran</strong> · Technical Product Management Portfolio</sub></p>
 
 
-## Postman execution evidence
 
-The `03-postman` collection is runnable against Postman Echo and has a GitHub Actions Newman workflow. This is a **public-echo API testing demonstration**, not a production booking API test. After a workflow run completes, download the `postman-newman-execution-report` artifact from the Actions run to inspect the actual JSON and HTML execution reports.
 
-[Postman test guide](03-postman/README.md) · [Workflow](.github/workflows/postman-tests.yml) · [Actions runs](https://github.com/NithinRavindran/Technical-Product-Management-Lab/actions/workflows/postman-tests.yml)
