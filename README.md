@@ -1,133 +1,103 @@
-<div align="center">
-  <img src="assets/technical-product-management-banner.svg" alt="Technical Product Management Lab — APIs, system workflows, integrations and product decisions" width="100%" />
-  <br/>
+# Technical Project Management, Project Delivery & Product Ownership
 
-  <a href="https://github.com/NithinRavindran/Technical-Product-Management-Lab/stargazers"><img src="https://img.shields.io/github/stars/NithinRavindran/Technical-Product-Management-Lab?style=for-the-badge&logo=github&color=1f6feb&label=STARS" alt="GitHub stars" /></a>
-  <a href="https://github.com/NithinRavindran/Technical-Product-Management-Lab/commits/main"><img src="https://img.shields.io/github/last-commit/NithinRavindran/Technical-Product-Management-Lab?style=for-the-badge&logo=git&color=0f9d82" alt="Last commit" /></a>
-  <img src="https://img.shields.io/badge/Focus-Technical%20Product%20Management-2563eb?style=for-the-badge" alt="Technical Product Management" />
-  <img src="https://img.shields.io/badge/Examples-Synthetic%20%26%20Illustrative-64748b?style=for-the-badge" alt="Synthetic and illustrative examples" />
+<div align="center">
+
+<img src="assets/technical-product-management-banner.svg" width="100%" alt="Technical delivery portfolio covering programme coordination, project governance, technical delivery and product ownership" />
+
+**Technical Project Management · Project Delivery · PMO Governance · Product Ownership · Engineering Coordination**
+
+[LinkedIn](https://www.linkedin.com/in/nithin-ravindran-422895103/) · [GitHub profile](https://github.com/NithinRavindran) · [Product Management portfolio](https://github.com/NithinRavindran/Product_Management_Ownership) · [Corporate Travel Platform](https://github.com/NithinRavindran/Corporate-Travel-Platform)
+
 </div>
 
-<h1 align="center">Turning business problems into reliable technical products.</h1>
-
-<p align="center">
-  A hands-on portfolio exploring how product thinking connects with APIs, integrations, system design, technical requirements and delivery.
-</p>
-
-<p align="center">
-  <a href="#-explore-the-lab">Explore the lab</a> ·
-  <a href="#-featured-case-studies">Case studies</a> ·
-  <a href="#-how-i-approach-technical-product-work">My approach</a> ·
-  <a href="#-connect">Connect</a>
-</p>
-
 ---
+
+## Purpose
+
+This repository complements my dedicated **Product Management** portfolio. It focuses on the practical work required to turn technical and product priorities into coordinated, controlled and verifiable delivery.
+
+It brings together three connected capability areas:
+
+1. **Technical Project Management & PMO** — planning, milestones, governance, RAID, dependencies, stakeholder reporting and delivery controls.
+2. **Project & Technical Delivery** — engineering coordination, API and system integrations, execution tracking, testing, UAT and release readiness.
+3. **Product Ownership** — backlog ownership, scope clarification, prioritisation, user stories, acceptance criteria and delivery decisions.
+
+The repository is a professional portfolio of methods, templates and illustrative case studies. It is not a claim that every example is a live employer deliverable or that I have held a formal programme-manager title.
 
 ## Recruiter quick start
 
-**Positioning:** Technical Product Management · API contracts · Integration reliability · Product delivery
-
-
-**Evidence status:** examples are synthetic and use a reserved placeholder host. Test cases are defined but not marked as executed or passed. No live API or production deployment is claimed.
-
----
-
-## ✦ What this lab is
-
-Technical Product Management sits at the intersection of **customer needs, business outcomes and engineering execution**.
-
-This repository is a practical showcase of the technical product skills needed to work confidently with engineering, architecture, QA, design and operational teams. It focuses on making complex systems understandable, defining clear product behaviour and anticipating the edge cases that affect real user journeys.
-
-**The goal:** demonstrate product judgement and technical fluency—not pretend that a Product Manager needs to be the system architect or write every line of code.
-
-## ◈ Explore the lab
-
-<div align="center">
-  <img src="assets/product-delivery-map.svg" alt="Product workflow from discovery and requirements through system design, validation and operations" width="100%" />
-</div>
-
-| AREA | WHAT YOU'LL FIND | OPEN |
-|---|---|---|
-| **01 · API fundamentals** | REST, HTTP methods, status codes, JSON and API literacy | [Explore →](01-api-fundamentals/README.md) |
-| **02 · API documentation** | OpenAPI contract, endpoint design and documentation review | [Explore →](02-api-documentation/README.md) |
-| **04 · System design** | Architecture context, sequence diagrams and system boundaries | [Explore →](04-system-design/README.md) |
-| **05 · Integrations** | Timeouts, retries, idempotency, webhooks and reconciliation | [Explore →](05-integrations/README.md) |
-| **06 · Technical requirements** | User stories, acceptance criteria, NFRs, dependencies and risks | [Explore →](06-technical-requirements/README.md) |
-| **07 · Product case studies** | Applied travel and healthcare integration scenarios | [Explore →](07-product-case-studies/README.md) |
-
-## ✧ Featured case studies
-
-<table>
-  <tr>
-    <td width="50%">
-      <h3>✈️ Travel booking API integration</h3>
-      <p>Explore supplier connectivity, price revalidation, booking state transitions, duplicate submission protection and uncertain outcomes.</p>
-      <p><strong>Focus:</strong> API orchestration · Idempotency · Reconciliation · Booking lifecycle</p>
-      <a href="07-product-case-studies/travel-booking-api-integration.md">Read the case study →</a>
-    </td>
-    <td width="50%">
-      <h3>🏥 Healthcare laboratory integration</h3>
-      <p>Explore HIMS–LIS workflows, patient and specimen matching, result exchange, message validation and exception handling.</p>
-      <p><strong>Focus:</strong> Interoperability · Data integrity · HL7/ASTM context · Auditability</p>
-      <a href="07-product-case-studies/healthcare-lab-integration.md">Read the case study →</a>
-    </td>
-  </tr>
-</table>
-
-## ⌘ Practical artefacts
-
-| ARTEFACT | PURPOSE |
+| Start here | What it demonstrates |
 |---|---|
-| [OpenAPI specification](02-api-documentation/travel-booking-openapi.yaml) | Example contract for booking creation and retrieval |
-| [System design diagrams](04-system-design/README.md) | Context and sequence views of a booking workflow |
-| [Technical feature brief](06-technical-requirements/README.md) | Scope, user story, Given/When/Then criteria and NFR prompts |
+| [Project governance and PMO](01-project-governance/README.md) | Project charter, governance cadence, status reporting and decision/action tracking |
+| [Planning and workstream management](02-project-planning/README.md) | Workstream plans, milestones, delivery trackers and schedule management |
+| [RAID and dependency management](03-risk-issue-dependency-management/README.md) | Risk, assumption, issue, dependency and escalation practices |
+| [Delivery execution](04-delivery-execution/README.md) | Sprint coordination, blockers, cross-functional execution and delivery control |
+| [Product ownership](05-product-ownership/README.md) | Backlog, prioritisation, user stories and acceptance criteria |
+| [Technical delivery and integrations](06-technical-delivery-integrations/README.md) | API delivery, integration coordination, system dependencies and technical validation |
+| [UAT and release management](07-quality-uat-release/README.md) | Test coordination, defect triage, release readiness and post-release review |
+| [Applied case studies](08-case-studies/README.md) | Travel technology and cybersecurity delivery scenarios |
 
-## ◉ How I approach technical product work
+## Professional context
 
-1. **Understand the problem** — identify users, pain points, business value and constraints.
-2. **Define the behaviour** — clarify scope, workflows, states, edge cases and acceptance criteria.
-3. **Map the system** — understand APIs, data ownership, dependencies and integration boundaries with engineering.
-4. **Validate the solution** — review contracts, test scenarios, failure handling, security and non-functional needs.
-5. **Prepare delivery** — align priorities, dependencies, release readiness and operational ownership.
-6. **Learn from outcomes** — use product and operational measures to guide iteration.
+My professional background spans enterprise SaaS, travel technology, cybersecurity and healthcare IT. The examples in this repository are informed by those domains while being reconstructed or illustrative to avoid sharing confidential employer information.
 
-## ◇ Tools, concepts & technical vocabulary
+Relevant delivery context from my experience includes:
 
-<div align="center">
+- Coordination across cross-functional engineering teams of 20+ members.
+- Delivery coordination across 20+ software releases.
+- Technical requirements and coordination for 15+ GDS, airline and hotel supplier integrations.
+- Current cybersecurity product delivery scope covering 2 concurrent workstreams, 3+ modules and 6+ features.
+- Project risk and dependency resolution activities across 2 projects.
+- Coordination across requirements, engineering, QA, UAT and release milestones.
 
-![REST](https://img.shields.io/badge/REST-API-0f766e?style=flat-square)
-![HTTP](https://img.shields.io/badge/HTTP-Protocols-2563eb?style=flat-square)
-![JSON](https://img.shields.io/badge/JSON-Data-64748b?style=flat-square)
-![OpenAPI](https://img.shields.io/badge/OpenAPI-Specification-6b4fbb?style=flat-square)
-![Swagger](https://img.shields.io/badge/Swagger-Documentation-85a30a?style=flat-square)
-![Mermaid](https://img.shields.io/badge/Mermaid-Diagrams-334155?style=flat-square)
-![SQL](https://img.shields.io/badge/SQL-Data%20Concepts-2563eb?style=flat-square)
-![Agile](https://img.shields.io/badge/Agile-Delivery-0f766e?style=flat-square)
+These are project/team and scope indicators. They should not be read as individual-only outcomes or as evidence of direct people-management authority.
 
-</div>
+## How the three disciplines connect
 
-Also covered: authentication, authorisation/RBAC, API lifecycle, pagination, versioning, retries, idempotency, observability, auditability, non-functional requirements and Agile product delivery.
+| Discipline | Primary question | Typical artefacts |
+|---|---|---|
+| Technical Project Management | Are scope, schedule, risks, dependencies and decisions controlled? | Project plan, milestone tracker, RAID log, status report |
+| Project Delivery | Are teams executing, validating and releasing the agreed scope? | Delivery tracker, sprint readiness, blocker log, test/release checklist |
+| Product Ownership | Are teams building the right thing with clear value and acceptance? | Product backlog, prioritisation, user stories, acceptance criteria |
 
-## ◌ Portfolio integrity & responsible use
+## Working principles
 
-- **Illustrative artefacts:** diagrams, API contracts, requirements and scenarios are constructed to demonstrate product reasoning.
-- **Synthetic data:** identifiers and payload examples are fictional; no real customer or patient data is included.
-- **Professional context:** domain familiarity reflects areas of work described in my professional background, but the examples are not presented as exact employer implementations.
-- **No confidential material:** this repository does not intentionally reproduce proprietary source code, internal architecture or confidential documentation.
-- **No unsupported claims:** proposed KPIs are labelled as candidate measures, not results from experiments unless explicitly stated.
+- **Make delivery visible:** clear owners, dates, dependencies, decisions and next actions.
+- **Surface risk early:** distinguish risks from issues and make escalation paths explicit.
+- **Keep plans actionable:** maintain realistic milestones and update forecasts when assumptions change.
+- **Protect product intent:** connect delivery scope to user needs, business outcomes and acceptance criteria.
+- **Coordinate without overstating authority:** distinguish facilitation and delivery leadership from direct line management.
+- **Close the loop:** carry work through testing, UAT, release readiness and post-release follow-up.
+- **Use evidence carefully:** label actual outcomes, project/team context, estimates and illustrative examples separately.
 
-Never commit credentials, access tokens, private certificates, production endpoints or personal data. Keep secrets in local environment variables or an approved secret manager.
+## Repository map
 
-## ↗ Connect
+| Folder | Focus |
+|---|---|
+| `01-project-governance` | Governance model, project charter, status reporting |
+| `02-project-planning` | Workstream plans, milestone tracking, schedule control |
+| `03-risk-issue-dependency-management` | RAID, dependency mapping, escalation |
+| `04-delivery-execution` | Execution cadence, blockers, cross-functional coordination |
+| `05-product-ownership` | Backlog, prioritisation, stories, acceptance criteria |
+| `06-technical-delivery-integrations` | APIs, integration planning, technical dependencies |
+| `07-quality-uat-release` | Test strategy, UAT, release readiness |
+| `08-case-studies` | Applied travel and cybersecurity delivery examples |
+| `templates` | Reusable working templates |
 
-<div align="center">
-  <a href="https://github.com/NithinRavindran"><img src="https://img.shields.io/badge/GitHub-NithinRavindran-181717?style=for-the-badge&logo=github" alt="GitHub profile" /></a>
-  <a href="https://www.linkedin.com/in/nithin-ravindran-422895103/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn profile" /></a>
-  <a href="https://github.com/NithinRavindran/PM"><img src="https://img.shields.io/badge/Product%20Portfolio-Explore-0f766e?style=for-the-badge&logo=github" alt="Product management portfolio" /></a>
-</div>
+## Portfolio integrity and confidentiality
 
-<p align="center"><sub>Built and maintained by <strong>Nithin Ravindran</strong> · Technical Product Management Portfolio</sub></p>
+- Templates and scenarios are illustrative unless explicitly identified as professional experience.
+- No employer-confidential plans, customer information, production endpoints, credentials or proprietary implementation details should be published.
+- Any metrics included in a case study must state whether they are actual, project/team-level, estimated or proposed.
+- Proposed KPIs are not reported results.
+- Examples should be adapted and validated before use in a live organisation.
 
+## Related portfolio
 
+- **Product Management:** [Product_Management_Ownership](https://github.com/NithinRavindran/Product_Management_Ownership) — product strategy, discovery, requirements, prioritisation and product case studies.
+- **Technical project delivery:** this repository — PMO governance, project execution, product ownership and technical delivery.
+- **Domain case study:** [Corporate-Travel-Platform](https://github.com/NithinRavindran/Corporate-Travel-Platform) — corporate travel product workflows, requirements, integrations and governance.
 
+## Connect
 
+[LinkedIn](https://www.linkedin.com/in/nithin-ravindran-422895103/) · [GitHub](https://github.com/NithinRavindran)
