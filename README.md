@@ -60,6 +60,20 @@ These are project/team and scope indicators. They should not be read as individu
 | Project Delivery | Are teams executing, validating and releasing the agreed scope? | Delivery tracker, sprint readiness, blocker log, test/release checklist |
 | Product Ownership | Are teams building the right thing with clear value and acceptance? | Product backlog, prioritisation, user stories, acceptance criteria |
 
+
+## Technical reference lab
+
+The repository also retains hands-on technical material that supports delivery conversations with engineering teams:
+
+| Reference area | What it demonstrates | Open |
+|---|---|---|
+| API fundamentals | HTTP, REST, methods, status codes and JSON | [API fundamentals](01-api-fundamentals/README.md) |
+| API documentation | OpenAPI contract structure and endpoint documentation | [API documentation](02-api-documentation/README.md) |
+| System design | System context, sequence flows and component boundaries | [System design](04-system-design/README.md) |
+| Integration reliability | Timeouts, retries, idempotency, webhooks and reconciliation | [Integrations](05-integrations/README.md) |
+| Testing | API test strategy and validation scenarios | [Testing](05-testing/api-test-strategy.md) |
+| Technical requirements | NFRs, user stories, acceptance criteria and dependencies | [Technical requirements](06-technical-requirements/README.md) |
+
 ## Working principles
 
 - **Make delivery visible:** clear owners, dates, dependencies, decisions and next actions.
